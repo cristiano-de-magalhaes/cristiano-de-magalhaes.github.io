@@ -34,7 +34,6 @@ ul,ol{list-style:none;margin:0;padding:0}
 .what b{font-weight:700}.what small{display:block;color:var(--soft);font-size:.95rem}.what p{margin:4px 0 0}
 .rail{position:relative;min-height:12px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 18.52%)}
 .rail i{position:absolute;top:5px;height:12px;background:var(--c)}
-.in .rail i{background:linear-gradient(90deg,transparent,var(--c) 90%)}.out .rail i{background:linear-gradient(90deg,var(--c) 68%,transparent)}
 .skills{margin:32px 0 0}.skills b{margin-right:12px}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.cols h3{font-size:1.25rem;margin-bottom:16px}
 .cols li{display:grid;grid-template-columns:3.2em 1fr;margin-bottom:12px}
